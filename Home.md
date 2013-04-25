@@ -1,6 +1,6 @@
 ## Asset folder names
 
-For asset folder names, use categories that represent function, such as  _Player_, _Enemies_, _Props_, _Scenery_, as opposed to naming them by asset type (_Textures_, _Models_, _Sound effects_).  This is a recommendation from the Unity 3D Platformer tutorial.
+For asset folder names, use categories that represent function, such as  _Player_, _Enemies_, _Props_, _Scenery_, as opposed to naming them by asset type ( _Textures_, _Models_, _Sound effects_).  This is a recommendation from the Unity 3D Platformer tutorial.
 
 ## Asset
 
