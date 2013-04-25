@@ -15,7 +15,7 @@ Assets created inside of the Unity editor include the following.
 
 ## Project
 
-In Unity, a project is a folder that contains the following subfolders.
+In Unity, a project is a folder that contains the following subfolders. __QUESTION: what is stored in these folders?__
 
 - _Assets_ 
 - _Library_
