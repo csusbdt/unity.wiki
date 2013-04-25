@@ -69,11 +69,15 @@ Sometimes when you add a new component to a prefab instance you break the link f
 
 ## Editor
 
-Inside the editor, _Shift-Control-C_ brings up the console window.
+There are 3 panels in the editor as follows.
 
 - The project panel contains a tree view of the project assets.
 - The hierarchy panel contains a tree view of game objects in the current scene.  
 - The view panel shows the current scene.
+
+To open the console window:
+
+- Press _Shift Control C_
 
 To open a scene:
 
