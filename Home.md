@@ -1,4 +1,4 @@
-See [Concepts](Concepts) for my notes on Unity.
+See [Concepts](https://github.com/csusbdt/unity/wiki/Concepts) for my notes on Unity.
 
 It looks like Unity's GUI system is weak.  See the following.
 
