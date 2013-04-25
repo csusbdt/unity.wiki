@@ -1,8 +1,12 @@
+## Project
+
+In Unity, a project is a folder that contains 2 subfolders: a folder to contain assets and another that contains scene documents.
+
 ## Asset
 
 In Unity, the term _asset_ describes an artifact that is used to build games.  
 
-Assets include artifacts created outside of Unity, such as the following.
+Assets created outside of the Unity editor include the following.
   - texture (an image)
   - 3D model (from Blender, Maya, etc.)
   - light (I don't know what this is.)
@@ -10,8 +14,8 @@ Assets include artifacts created outside of Unity, such as the following.
   - level geometry (mesh created in Blender, etc.)
   - script (written in C#, Unity Javascript or Boo)
 
-Assets also include artifacts created within the Unity editor, such as the following.
-  - prefab __QUESTION: can prefab be defined as a clonable game object prototype?__
+Assets created inside of the Unity editor include the following.
+  - prefab
 
 Project assets are stored under a folder called _assets_.  The recommendation from the Unity 3D Platformer tutorial is to name subfolders according to function as opposed to asset type.  
 
@@ -63,6 +67,18 @@ Sometimes when you add a new component to a prefab instance you break the link f
 
 Inside the editor, _Shift-Control-C_ brings up the console window.
 
-In the project panel, expand the scene node, right click theGame and select open scene.  The hierarchy panel appears.  In this panel, select spaceship, move mouse arrow into the scene window and press 'F' key to center the scene viewing camera on the spaceship.
+- The project panel contains a tree view of the project assets.
+- The hierarchy panel contains a tree view of game objects in the current scene.  
+- The view panel shows the current scene.
 
-The hierarchy panel contains a tree view of game objects in the current scene.  The view panel shows the current scene.  The project panel contains a tree view of the project assets.
+To open a scene:
+
+- In the project panel, expand the scene node.
+- Right click a scene and select open scene. 
+- The hierarchy panel appears.
+
+To view a game object:
+
+- In the hierarchy panel, select a game object.
+- Move the mouse arrow into the scene window.
+- Press the _F_ key to center the scene viewing camera on the game object.
