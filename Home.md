@@ -1,7 +1,3 @@
-## Project
-
-In Unity, a project is a folder that contains 2 subfolders: a folder to contain assets and another that contains scene documents.
-
 ## Asset
 
 In Unity, the term _asset_ describes an artifact that is used to build games.  
@@ -17,7 +13,15 @@ Assets created outside of the Unity editor include the following.
 Assets created inside of the Unity editor include the following.
   - prefab
 
-Project assets are stored under a folder called _assets_.  The recommendation from the Unity 3D Platformer tutorial is to name subfolders according to function as opposed to asset type.  
+## Project
+
+In Unity, a project is a folder that contains the following subfolders.
+
+- _Assets_ 
+- _Library_
+- _ProjectSettings_
+
+The recommendation from the Unity 3D Platformer tutorial is to name asset subfolders according to function as opposed to asset type.  
 
 The following are examples of good asset folder names.
 
