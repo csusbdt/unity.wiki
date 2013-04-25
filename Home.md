@@ -1,10 +1,34 @@
 ## Asset folder names
 
-For asset folder names, use categories that represent function, such as  _Player_, _Enemies_, _Props_, _Scenery_, as opposed to naming them by asset type (_Textures_, _Models_, _Sound effects_).  This is a recommendation from the Unity 3D Platformer tutorial.
-
 ## Asset
 
-The term _asset_ describes an artifact that can be a component used to build a game in Unity.  Assets include artifacts created outside of Unity, such as textures, models, lights, audio sources, level geometry, and scripts, as well as assets created within the Unity editor, such as prefabs.
+The term _asset_ describes an artifact that can be a component used to build a game in Unity.  
+
+Assets include artifacts created outside of Unity, such as the following.
+  - texture (an image)
+  - 3D model (from Blender, Maya, etc.)
+  - light (I don't know what this is.)
+  - audio source (sound file)
+  - level geometry (mesh created in Blender, etc.)
+  - script (written in C#, Unity Javascript or Boo)
+
+Assets also include artifacts created within the Unity editor, such as the following.
+  - prefab (clonable game object prototype?)
+
+Project assets are stored under a folder called _assets_.  The recommendation from the Unity 3D Platformer tutorial is to name subfolders according to function as opposed to asset type.  
+
+The following are examples of good asset folder names.
+
+- _Player_
+- _Enemies_
+- _Props_
+- _Scenery_
+
+The following are examples of bad asset folder names.
+
+- _Textures_
+- _Models_
+- _Sound effects_
 
 ## Scene
 
