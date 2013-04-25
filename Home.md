@@ -1,5 +1,3 @@
-## Asset folder names
-
 ## Asset
 
 The term _asset_ describes an artifact that can be a component used to build a game in Unity.  
