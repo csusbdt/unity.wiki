@@ -1,6 +1,6 @@
 ## Asset
 
-The term _asset_ describes an artifact that can be a component used to build a game in Unity.  
+In Unity, the term _asset_ describes an artifact that is used to build games.  
 
 Assets include artifacts created outside of Unity, such as the following.
   - texture (an image)
@@ -42,7 +42,7 @@ In Unity, a _scene_ is a loadable unit, called a _map_ or _level_ in other game 
 
 ## Game object
 
-- Game objects live in scenes.  __QUESTION: are game objects local to scenes? or can they be passed between scenes? In other words, are they created and destroyed along with their containing scenes? __
+- Game objects live in scenes.  __QUESTION: are game objects local to scenes? or can they be passed between scenes? In other words, are they created and destroyed along with their containing scenes?__
 - _Game objects_ are containers of components. 
 - _Components_ provide behavior to game objects.
 - All game objects have at least a transform component.
@@ -55,7 +55,7 @@ In Unity, a _scene_ is a loadable unit, called a _map_ or _level_ in other game 
 
 A _prefab_ is a pre-fabricated game object that acts like a template out of which other game object instances are created and placed in a scene.
 
-Instances of prefabs in scenes contain links to the original prefab.  This means that you can modify the attributes of all game object instances from a prefab by modifying the corresponding attribute in their prefab.
+Game object instances of prefabs in scenes contain links to the original prefab.  This means that you can modify a given attribute for all instances of a prefab by modifying the attribute in the prefab.
 
 Sometimes when you add a new component to a prefab instance you break the link from the game object to the prefab. __QUESTION: Does this mean Unity will clone the prefab so that your game object becomes independent of the prefab?__
 
