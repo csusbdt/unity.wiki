@@ -12,10 +12,10 @@ In Unity, a _scene_ is a loadable unit, called a _map_ or _level_ in other game 
 
 - A scene is a document.
 - A scene is used to implement one of the following tasks.
-- - Provide a virtual world for the player (level or map).
-- - Provide a game menu (such as an inventory screen or options screen).
-- - Present a cut scene.
-- - Perform internal initialization (normally at game start up).
+-- Provide a virtual world for the player (level or map).
+-- Provide a game menu (such as an inventory screen or options screen).
+-- Present a cut scene.
+-- Perform internal initialization (normally at game start up).
 - A scene is a collection of interacting _game objects_.
 
 ## Game object
