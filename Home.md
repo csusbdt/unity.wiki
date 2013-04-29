@@ -1,5 +1,7 @@
 See [Concepts](https://github.com/csusbdt/unity/wiki/Concepts) for my notes on Unity.
 
+See [Characters](https://github.com/csusbdt/unity/wiki/Characters) for my notes on animated characters.
+
 It looks like Unity's GUI system is weak.  See the following.
 
 - [Unity3D Pet Peeves](http://ralphbarbagallo.com/2011/09/06/unity3d-pet-peeves/)
