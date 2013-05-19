@@ -19,3 +19,5 @@ Within each of the above categories, order items by visibility in the following 
 1. internal
 1. protected
 1. private
+
+For asset folder names, use categories that represent function, such as  "Player", "Enemies", "Props", "Scenery", as opposed to naming them by asset type ("Textures", "Models", "Sound effects").  This is a recommendation from the Unity 3D Platformer tutorial.
