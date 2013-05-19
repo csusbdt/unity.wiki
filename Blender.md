@@ -6,7 +6,7 @@ This page contains my notes on Blender.
 
 - __3D Cursor__ This is a point that looks like a target in 3D windows. Left clicking in a 3D window changes the location of the 3D cursor.
 - __Edit mode__ Operations apply to components of a selected object.
-- __Object mode__ Operations apply to select objects.
+- __Object mode__ Operations apply to selected objects.
 - __Sticky vertices__ UV coordinates are stored with vertices.
 - __UV faces__ UV coordinates are stored with faces.
 
