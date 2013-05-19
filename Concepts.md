@@ -67,6 +67,10 @@ Game object instances of prefabs in scenes contain links to the original prefab.
 
 Sometimes when you add a new component to a prefab instance you break the link from the game object to the prefab. __QUESTION: Does this mean Unity will clone the prefab so that your game object becomes independent of the prefab?__
 
+## GUI
+
+Unity uses [an immediate mode GUI](http://mollyrocket.com/861).
+
 ## Editor
 
 There are 3 panels in the editor as follows.
