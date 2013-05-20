@@ -1,6 +1,7 @@
 ## Current reading
 
 - [Tutorial on level development tool building](http://www.walkerboystudio.com/html/unity_course_lab_3.html)
+- [Blender 2.6 Essential Training](http://www.lynda.com/Blender-2-5-tutorials/Blender-2-6-Essential-Training/87088-2.html)
 
 ## My notes
 
