@@ -4,6 +4,12 @@
 - [Tutorial on level development tool building](http://www.walkerboystudio.com/html/unity_course_lab_3.html)
 - [Blender 2.6 Essential Training](http://www.lynda.com/Blender-2-5-tutorials/Blender-2-6-Essential-Training/87088-2.html)
 
+On 2D animation:
+
+- [What's the best way to make 2D games with Unity?](http://www.reddit.com/r/Unity3D/comments/10amzx/whats_the_best_way_to_make_2d_games_with_unity/)
+- [2D in Unity3D](http://robotloveskitty.tumblr.com/post/29862679596/2d-in-unity3d)
+- [Comparison of 2D frameworks for Unity 3D](http://www.thesecretpie.com/2012/07/comparison-of-2d-frameworks-for-unity-3d.html)
+
 ## My notes
 
 - [Basic Concepts](https://github.com/csusbdt/unity/wiki/Concepts)
