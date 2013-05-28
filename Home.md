@@ -1,5 +1,6 @@
 ## Current reading
 
+- [Unity 2D Game Tutorial - Part 1 Sprites and You](http://www.youtube.com/watch?v=DZucUpZtg2U) 2D animations in Unity
 - [How does StartCoroutine / yield return pattern really work in Unity?](http://stackoverflow.com/questions/12932306/how-does-startcoroutine-yield-return-pattern-really-work-in-unity)
 - [Tutorial on level development tool building](http://www.walkerboystudio.com/html/unity_course_lab_3.html)
 - [Blender 2.6 Essential Training](http://www.lynda.com/Blender-2-5-tutorials/Blender-2-6-Essential-Training/87088-2.html)
