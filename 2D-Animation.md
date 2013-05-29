@@ -19,3 +19,8 @@ Set the format to RGBA 32 bit.
 Hit apply.
 
 Create a material asset.  Call it Player-Mat.  Assign Player-Tex to Player-Mat.
+
+Assign Player-Mat to element0 of the materials list in mesh renderer of the Player object.
+
+Change the tiling and offset in Player-Mat to get the first frame to render on the Player cube.
+
