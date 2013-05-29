@@ -24,5 +24,7 @@ Assign Player-Mat to element0 of the materials list in mesh renderer of the Play
 
 Change the tiling and offset in Player-Mat to get the first frame to render on the Player cube.
 
-Set the shader in Player-Mat to transparent/cutout/diffuse.
+Set the shader in Player-Mat to transparent/cutout/diffuse.  Adjust alpha cutoff as needed.
+
+
 
