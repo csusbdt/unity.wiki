@@ -1,3 +1,5 @@
+The following notes derived from [this video](http://www.youtube.com/watch?v=DZucUpZtg2U).
+
 Create a new project.  It is not necessary to include any pre-supplied asset packages.
 
 Change camera position to (0, 0, 10) and set rotation to (0, 180, 0).  Now, objects that are not rotated will face into the camera.  (Facing is in positive z direction.)
@@ -25,6 +27,5 @@ Assign Player-Mat to element0 of the materials list in mesh renderer of the Play
 Change the tiling and offset in Player-Mat to get the first frame to render on the Player cube.
 
 Set the shader in Player-Mat to transparent/cutout/diffuse.  Adjust alpha cutoff as needed.
-
 
 
