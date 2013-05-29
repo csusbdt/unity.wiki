@@ -4,7 +4,9 @@ Change camera position to (0, 0, 10) and set rotation to (0, 180, 0).  Now, obje
 
 Edit render settings and set ambient light to white.
 
-Copy an sprite image into the assets folder.
+Create a game object called Player.
+
+Copy an sprite image into the assets folder.  Name it Player-Tex.
 
 Select the asset texture that that its properties are displayed in the inspector.
 
@@ -15,3 +17,5 @@ Set the wrap mode to clamp.
 Set the filter mode to point.
 Set the format to RGBA 32 bit.
 Hit apply.
+
+Create a material asset.  Call it Player-Mat.  Assign Player-Tex to Player-Mat.
