@@ -2,7 +2,7 @@ The following notes derived from [this video](http://www.youtube.com/watch?v=DZu
 
 Create a new project.  It is not necessary to include any pre-supplied asset packages.
 
-Change camera position to (0, 0, -10).  Now, objects that are not rotated will face into the camera.  (Facing is in positive z direction.)
+Change camera position to (0, 0, -10).  The facing direction in Unity is positive z, so the camera faces the XY plane, where positive X faces to the right and positive Y faces up.
 
 Edit render settings and set ambient light to white.
 
