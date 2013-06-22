@@ -40,7 +40,7 @@ The following are examples of bad asset folder names.
 
 In Unity, a _scene_ is a loadable unit, called a _map_ or _level_ in other game engines.
 
-- A scene is a document.
+- A scene is stored in your project as a document.
 - A scene is used to implement one of the following tasks.
   - Provide a virtual world for the player (level or map).
   - Provide a game menu (such as an inventory screen or options screen).
@@ -50,22 +50,24 @@ In Unity, a _scene_ is a loadable unit, called a _map_ or _level_ in other game 
 
 ## Game object
 
-- Game objects live in scenes.  __QUESTION: are game objects local to scenes? or can they be passed between scenes? In other words, are they created and destroyed along with their containing scenes?__
-- _Game objects_ are containers of components. 
+- Scenes are containers of game objects.
+- Game objects are defined in scenes; there definitions appear within their scene documents.
+- Game objects are created and destroyed along with their containing scenes.  QUESTION: if a game object is an instance of a prefab, can data be stored in the prefab, persisted across scenes, and thereby shared with other instances?
+- A game object is either a top-level object or it is a child of another game object.
+- _Game objects_ are containers of components.
 - _Components_ provide behavior to game objects.
 - All game objects have at least a transform component.
 - A _transform_ component provides a location and orientation in space.
-- Scripts are attached to game objects as components.
-- A game object can be a child of another game object.
 - The transform of a game object is relative to the transform of its parent.  
+- Scripts are attached to game objects as components.
 
 ## Prefab
 
-A _prefab_ is a pre-fabricated game object that acts like a template out of which other game object instances are created and placed in a scene.
-
-Game object instances of prefabs in scenes contain links to the original prefab.  This means that you can modify a given attribute for all instances of a prefab by modifying the attribute in the prefab.
-
-Sometimes when you add a new component to a prefab instance you break the link from the game object to the prefab. __QUESTION: Does this mean Unity will clone the prefab so that your game object becomes independent of the prefab?__
+- A _prefab_ is a template out of which game object instances are created and placed in a scene.  
+- A prefab is an asset and is therefore located under the Assets folder.
+- To create a prefab, you first create a game object in a scene, and then convert it to a prefab, after which it's definition is located within the Assets folder (as opposed to a scene file).
+- Game objects that are instances of prefabs contain links to the original prefab.  This means that you can modify a given attribute for all instances of a prefab by modifying the attribute in the prefab.
+- Sometimes when you add a new component to a prefab instance you break the link from the game object to the prefab. __QUESTION: Does this mean Unity will clone the prefab so that your game object becomes independent of the prefab?__
 
 ## GUI
 
