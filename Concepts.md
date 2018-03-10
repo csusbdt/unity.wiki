@@ -6,7 +6,7 @@ Assets created outside of the Unity editor include the following.
   - texture (an image)
   - 3D model (from Blender, Maya, etc.)
   - light (I don't know what this is.)
-  - audio source (sound file)
+  - audio clip (sound file)
   - level geometry (mesh created in Blender, etc.)
   - script (written in C#, Unity Javascript or Boo)
 
