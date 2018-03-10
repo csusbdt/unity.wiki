@@ -3,6 +3,10 @@
 - [Basic Concepts](https://github.com/csusbdt/unity/wiki/Concepts)
 - [Coding Conventions](https://github.com/csusbdt/unity/wiki/Coding-Convention)
 
+## Challenge
+
+* Create a game using only the standard assets.
+
 ## Unused Notes
 
 - [2D Animation](https://github.com/csusbdt/unity/wiki/2D-Animation) (Old, probably outdated.)
