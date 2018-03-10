@@ -12,6 +12,7 @@ Assets created outside of the Unity editor include the following.
 
 Assets created inside of the Unity editor include the following.
   - prefab
+  - scene
 
 ## Project
 
@@ -51,7 +52,7 @@ In Unity, a _scene_ is a loadable unit, called a _map_ or _level_ in other game 
 ## Game object
 
 - Scenes are containers of game objects.
-- Game objects are defined in scenes; there definitions appear within their scene documents.
+- Game objects are defined in scenes; their definitions appear within their scene documents.
 - Game objects are created and destroyed along with their containing scenes.  QUESTION: if a game object is an instance of a prefab, can data be stored in the prefab, persisted across scenes, and thereby shared with other instances?
 - A game object is either a top-level object or it is a child of another game object.
 - _Game objects_ are containers of components.
@@ -59,7 +60,7 @@ In Unity, a _scene_ is a loadable unit, called a _map_ or _level_ in other game 
 - All game objects have at least a transform component.
 - A _transform_ component provides a location and orientation in space.
 - The transform of a game object is relative to the transform of its parent.  
-- Scripts are attached to game objects as components.
+- Scripts are attached to game objects as components.  QUESTION: what is the life cycle of a game object and what functions in component scripts are called when?
 
 ## Prefab
 
@@ -67,19 +68,21 @@ In Unity, a _scene_ is a loadable unit, called a _map_ or _level_ in other game 
 - A prefab is an asset and is therefore located under the Assets folder.
 - To create a prefab, you first create a game object in a scene, and then convert it to a prefab, after which it's definition is located within the Assets folder (as opposed to a scene file).
 - Game objects that are instances of prefabs contain links to the original prefab.  This means that you can modify a given attribute for all instances of a prefab by modifying the attribute in the prefab.
-- Sometimes when you add a new component to a prefab instance you break the link from the game object to the prefab. __QUESTION: Does this mean Unity will clone the prefab so that your game object becomes independent of the prefab?__
+- Sometimes when you add a new component to a prefab instance you break the link from the game object to the prefab.
 
 ## GUI
 
-Unity uses [an immediate mode GUI](http://mollyrocket.com/861).
+Unity uses [an immediate mode GUI](http://mollyrocket.com/861) as opposed to _retained mode_.
+This means you check for GUI events in an update method that runs for each frame of animation.
 
 ## Editor
 
-There are 3 panels in the editor as follows.
+The editor's application window contains the following sub-windows, called _views_.
 
-- The project panel contains a tree view of the project assets.
-- The hierarchy panel contains a tree view of game objects in the current scene.  
-- The view panel shows the current scene.
+- The project view contains a tree view of the project assets.
+- The hierarchy view contains a tree view of game objects in the currently selected scene.  
+- The scene view shows the current scene.
+- The game view is used to run the selected scene for testing.
 
 To open the console window:
 
@@ -87,8 +90,8 @@ To open the console window:
 
 To open a scene:
 
-- In the project panel, expand the scene node.
-- Right click a scene and select open scene. 
+- In the project view, locate a scene asset.
+- Right click the scene and select open scene. 
 - The hierarchy panel appears.
 
 To view a game object:
