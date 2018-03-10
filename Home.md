@@ -2,6 +2,7 @@
 
 - [Basic Concepts](https://github.com/csusbdt/unity/wiki/Concepts)
 - [Coding Conventions](https://github.com/csusbdt/unity/wiki/Coding-Convention)
+- [Sample project to show how to setup Git repo for Unity projects](https://github.com/csusbdt/lucky)
 
 ## Challenge
 
