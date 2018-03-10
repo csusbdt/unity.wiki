@@ -1,3 +1,5 @@
+__THIS IS OLD AND OUTDATED.__
+
 The following notes derived from [this video](http://www.youtube.com/watch?v=DZucUpZtg2U).
 
 Create a new project.  It is not necessary to include any pre-supplied asset packages.
