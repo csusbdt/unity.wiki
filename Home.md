@@ -6,6 +6,7 @@
 - [Exercises](https://github.com/csusbdt/unity/wiki/Exercises)
 - [[Input]]
 - [Use `FixedUpdate` instead of `Update` for physics code.](https://docs.unity3d.com/Manual/EventFunctions.html) Also, use `LateUpdate` for code that adjusts a camera that points to a moving object.
+- `Awake` is called before `Start`.
 
 ## Challenge
 
