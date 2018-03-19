@@ -8,3 +8,5 @@ The roles of the event system include the following:
 * Update all input modules
 
 The purpose of an input module is to convert hardware specific input into events (eg. left mouse button click) into events that propagate through the messaging system.
+
+There are 2 built-in input modules, the Standalone Input Module and the Touch Input Module, which support common game configurations for keyboard, mouse, touch and controller input. 
