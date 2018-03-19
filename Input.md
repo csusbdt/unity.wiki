@@ -15,7 +15,9 @@ There are 2 built-in input modules, the Standalone Input Module and the Touch In
 
 To configure for selecting objects, add the Standalone Input Module as a component to some game object in the scene. This causes the EventSystem script to be added as a component.
 
-The following script will print _clicked_ when the user clicks the script's object.
+Add a PhysicsRaycaster to the main camera.
+
+The following script shows how to handle click events on an object.
 
 ~~~
 using UnityEngine;
