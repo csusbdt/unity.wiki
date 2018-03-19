@@ -1,4 +1,4 @@
-[EventSystem](file:///Applications/Unity/Unity.app/Contents/Documentation/en/Manual/EventSystem.html)
+[EventSystem](https://docs.unity3d.com/Manual/EventSystem.html)
 
 ## How to make a 3D object respond to mouse clicks
 
