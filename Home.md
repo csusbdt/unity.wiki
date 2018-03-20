@@ -11,6 +11,7 @@
   - Use `OnGUI` for gui events.
   - `Awake` is called before `Start`.
   - Use `OnCollisionEnter` et al. for physics events.
+  - Use `Time.deltaTime` inside an update method to get the time from the last update.
 
 ## Challenge
 
