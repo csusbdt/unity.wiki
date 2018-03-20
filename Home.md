@@ -5,10 +5,11 @@
 - [Sample project to show how to setup Git repo for Unity projects](https://github.com/csusbdt/lucky)
 - [Exercises](https://github.com/csusbdt/unity/wiki/Exercises)
 - [[Input]]
-- [Use `FixedUpdate` instead of `Update` for physics code.](https://docs.unity3d.com/Manual/EventFunctions.html)
-- Use `LateUpdate` for code that adjusts a camera that points to a moving object.
-- Use `OnGUI` for gui events.
-- `Awake` is called before `Start`.
+- [Event functions](https://docs.unity3d.com/Manual/EventFunctions.html)
+  - Use `FixedUpdate` instead of `Update` for physics code.
+  - Use `LateUpdate` for code that adjusts a camera that points to a moving object.
+  - Use `OnGUI` for gui events.
+  - `Awake` is called before `Start`.
 
 ## Challenge
 
