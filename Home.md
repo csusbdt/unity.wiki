@@ -12,6 +12,7 @@
   - `Awake` is called before `Start`.
   - Use `OnCollisionEnter` et al. for physics events.
   - `Time.deltaTime` is the time it took to complete the last frame of animation.  Use inside the `Update` function.
+  - Use `Time.fixedDeltaTime` inside the `FixedUpdate` function.
 
 ## Challenge
 
