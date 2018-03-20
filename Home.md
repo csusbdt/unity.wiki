@@ -10,6 +10,7 @@
   - Use `LateUpdate` for code that adjusts a camera that points to a moving object.
   - Use `OnGUI` for gui events.
   - `Awake` is called before `Start`.
+  - Use `OnCollisionEnter` et al. for physics events.
 
 ## Challenge
 
