@@ -2,7 +2,7 @@
 
 ## How to make a 3D object respond to mouse clicks
 
-> Note that I developed this procedure before learning that simply adding `OnMouseDown` to a script attached to a game object does the same thing. But I'll leave the following solution here until I discover more about how this works.
+> I developed this procedure before learning that simply adding `OnMouseDown` to a script attached to a game object does the same thing. But I'll leave the following solution here until I discover more about how this works.
 
 To configure for selecting objects, add the Standalone Input Module as a component to some game object in the scene. This causes the EventSystem script to be added as a component.
 
