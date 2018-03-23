@@ -20,6 +20,8 @@ To add game objects to a scene at runtime, use the `Instantiate` function inheri
 
 Use the [Range attribute](https://unity3d.com/learn/tutorials/topics/scripting/attributes) to restrict values entered through the Inspector.
 
+[One extra frame will be issued after `OnApplicationPause` is called to allow the game to show graphics that indicate the paused state.](https://docs.unity3d.com/Manual/ExecutionOrder.html)
+
 ## Challenge
 
 * Create a game using only the standard assets.
