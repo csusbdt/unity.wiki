@@ -16,6 +16,8 @@
 
 To add game objects to a scene at runtime, use the `Instantiate` function inherited through the Object class.  To destroy them, use the Object's `Destroy` function.  See [Creating and Destroying GameObjects](https://docs.unity3d.com/Manual/CreateDestroyObjects.html) for more information.
 
+[Coroutines](https://docs.unity3d.com/Manual/Coroutines.html) can be used for logic that would otherwise go into an update function.
+
 ## Challenge
 
 * Create a game using only the standard assets.
