@@ -18,6 +18,8 @@ To add game objects to a scene at runtime, use the `Instantiate` function inheri
 
 [Coroutines](https://docs.unity3d.com/Manual/Coroutines.html) can be used for logic that would otherwise go into an update function.
 
+Use the [Range attribute](https://unity3d.com/learn/tutorials/topics/scripting/attributes) to restrict values entered through the Inspector.
+
 ## Challenge
 
 * Create a game using only the standard assets.
