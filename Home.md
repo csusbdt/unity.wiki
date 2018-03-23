@@ -6,13 +6,12 @@
 - [Exercises](https://github.com/csusbdt/unity/wiki/Exercises)
 - [[Input]]
 - [Event functions](https://docs.unity3d.com/Manual/EventFunctions.html)
-  - Use `FixedUpdate` instead of `Update` for physics code.
+  - Use `FixedUpdate` for physics code. Use `Time.fixedDeltaTime` inside the `FixedUpdate` function.
   - Use `LateUpdate` for code that adjusts a camera that points to a moving object.
   - Use `OnGUI` for gui events.
   - `Awake` is called before `Start`.
   - Use `OnCollisionEnter` et al. for physics events.
   - `Time.deltaTime` is the time it took to complete the last frame of animation.  Use inside the `Update` function.
-  - Use `Time.fixedDeltaTime` inside the `FixedUpdate` function.
 
 To add game objects to a scene at runtime, use the `Instantiate` function inherited through the Object class.  To destroy them, use the Object's `Destroy` function.  See [Creating and Destroying GameObjects](https://docs.unity3d.com/Manual/CreateDestroyObjects.html) for more information.
 
