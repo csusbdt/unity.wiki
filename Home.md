@@ -22,8 +22,6 @@ Use the [Range attribute](https://unity3d.com/learn/tutorials/topics/scripting/a
 
 [One extra frame will be issued after `OnApplicationPause` is called to allow the game to show graphics that indicate the paused state.](https://docs.unity3d.com/Manual/ExecutionOrder.html)
 
-- [Open source matchmaker for Unity](https://github.com/fishfred/MatchmakerForUnity)
-
 ## Challenge
 
 * Create a game using only the standard assets.
