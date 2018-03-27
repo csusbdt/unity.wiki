@@ -13,6 +13,7 @@
   - `Awake` is called before `Start`.
   - Use `OnCollisionEnter` et al. for physics events.
   - `Time.deltaTime` is the time it took to complete the last frame of animation.  Use inside the `Update` function.
+- [[NavMesh]]
 
 To add game objects to a scene at runtime, use the `Instantiate` function inherited through the Object class.  To destroy them, use the Object's `Destroy` function.  See [Creating and Destroying GameObjects](https://docs.unity3d.com/Manual/CreateDestroyObjects.html) for more information.
 
