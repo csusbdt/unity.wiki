@@ -21,6 +21,7 @@ This page contains my notes on Blender.
 - __X__ Delete
 - __A__ Toggle selection between all and none.
 - __Shift + S__ Open snap menu.
+- __B__ Box select.
 
 ## Mouse Commands
 
