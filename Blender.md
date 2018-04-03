@@ -26,7 +26,7 @@ This page contains my notes on Blender.
 ## Mouse Commands
 
 - __left click__ Set 3D cursor.
-- __right click__ Select.
+- __right click__ Select object.
 - __shift + right click__ Accumulate select.
 - __alt + left drag__ Rotate object around its pivot.
 
