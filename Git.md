@@ -16,6 +16,12 @@ From the menu, select __Edit ... Project Settings ... Editor__.
 * Set the _Version Control Mode_ to __Visible Meta Files__.
 * Set the _Asset Serialization Mode_ to __Force Text__.
 
+In the project folder (outside of the editor), create a Git repository.
+
+~~~
+git init
+~~~
+
 In the project folder (outside of the editor), create __.gitattributes__ with the following contents.
 
 ~~~
