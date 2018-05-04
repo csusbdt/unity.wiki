@@ -10,8 +10,9 @@ git lfs
 
 For the Unity project you want to put under Git version control, do the following.
 
-* Create a new or open an existing Unity project in the Unity editor.
-* From the menu, select __Edit ... Project Settings ... Editor__.
+Create a new or open an existing Unity project in the Unity editor.
+
+From the menu, select __Edit ... Project Settings ... Editor__.
 * Set the _Version Control Mode_ to __Visible Meta Files__.
 * Set the _Asset Serialization Mode_ to __Force Text__.
 
