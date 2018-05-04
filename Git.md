@@ -1,4 +1,4 @@
-## How to use Unity with Git
+## How to Setup Unity with Git to Work Together
 
 If not already installed, install [Git LFS](https://git-lfs.github.com/).
 
